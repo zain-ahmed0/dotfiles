@@ -1,0 +1,5 @@
+.DS_Store
+
+# Work/local-only config must never be committed
+*.work
+*.local

@@ -1,0 +1,39 @@
+[user]
+	name = Zain Ahmed
+	email = zain.auk05@gmail.com
+[credential]
+	helper = osxkeychain
+[core]
+	autocrlf = input
+	excludesfile = ~/.config/git/ignore
+	ignorecase = true
+	safecrlf = false
+[color]
+	ui = auto
+	diff = auto
+	status = auto
+	branch = auto
+	interactive = auto
+[alias]
+	qlog = log --oneline --decorate -n10
+	qstatus = status --short
+	qgraph = log --pretty=oneline --decorate --abbrev-commit --graph --all
+	qfiles = log --name-status --oneline -n1 --no-decorate
+	fpush = push --force-with-lease
+[init]
+	defaultBranch = main
+[push]
+	default = simple
+[diff]
+	algorithm = histogram
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[i18n]
+	filesEncoding = utf-8
+[gui]
+	encoding = utf-8
+[safe]
+	directory = /opt/homebrew

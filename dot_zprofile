@@ -1,0 +1,19 @@
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+export LANG=en_US.UTF-8
+
+# AWS-Vault Session Configuration
+export AWS_EC2_METADATA_DISABLED=true
+export AWS_SESSION_TTL=8h
+export AWS_ASSUME_ROLE_TTL=1h
+
+typeset -U path
+path=(
+  "$HOMEBREW_PREFIX/bin"
+  "$HOMEBREW_PREFIX/sbin"
+  "$HOMEBREW_PREFIX/opt/curl/bin"
+  "$HOMEBREW_PREFIX/opt/coreutils/libexec/gnubin"
+  "$HOMEBREW_PREFIX/opt/kubernetes-cli@1.31/bin"
+  "$HOME/.dotnet/tools"
+  $path
+)
